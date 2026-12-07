@@ -1,0 +1,8 @@
+{
+  "name": "PHYSICS LAB",
+  "description": "Explore Physics. Experiment. Understand. Interactive bilingual physics simulation laboratory covering thermodynamics, electromagnetism, optics, waves, relativity, quantum, atomic, nuclear, electronics, and astrophysics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

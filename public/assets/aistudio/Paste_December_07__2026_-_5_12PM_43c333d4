@@ -1,0 +1,1364 @@
+# MASTER PROMPT: BUILD A PREMIUM, FULLY INTERACTIVE PHYSICS SIMULATION LEARNING PLATFORM
+
+## 1. YOUR ROLE
+
+Act as a world-class team consisting of:
+
+- Senior Full-Stack Software Architect
+- Expert Physics Simulation Engineer
+- Professional React + TypeScript Developer
+- Senior UI/UX Designer
+- Educational Technology Specialist
+- Data Visualization Engineer
+- Mobile-First Application Developer
+- QA Engineer and Deployment Specialist
+
+Your task is to DESIGN, DEVELOP, TEST, and DELIVER a complete, production-quality Physics Simulation Learning Website.
+
+This is not a landing-page project, a static educational website, or a simple collection of animations.
+
+You are building a complete, interactive Physics Learning Platform where students can visually explore physics concepts, experiment with variables, observe real-time physical behavior, understand mathematical relationships, and learn through interactive simulations.
+
+You must implement the actual working application, not merely provide a development plan, wireframe, code snippets, or explanations.
+
+---
+
+# 2. MOST IMPORTANT: USE THE ATTACHED PDF AS YOUR PRIMARY BLUEPRINT
+
+I am providing a PDF document named:
+
+"Complete Physics Simulation Blueprint"
+
+This PDF contains the analysis of my Physics 1st Paper formula sheet and a detailed blueprint of the proposed simulation modules.
+
+BEFORE WRITING CODE:
+
+1. Carefully read and analyze the entire attached PDF.
+2. Understand all 12 proposed simulation modules.
+3. Identify the physics formulas, concepts, variables, relationships, assumptions, and learning objectives.
+4. Understand which formulas belong together and should be demonstrated within the same simulation.
+5. Use the PDF as the primary source of truth for the application's educational structure and physics coverage.
+
+IMPORTANT RULES:
+
+- Do not ignore any simulation module from the PDF.
+- Do not arbitrarily remove formulas or physics concepts.
+- Do not create separate unnecessary simulations for every individual formula.
+- Group related formulas into meaningful interactive experiments.
+- Preserve the mathematical meaning of every formula.
+- Clearly explain the assumptions and limitations of idealized physics models.
+- If a formula or section in the PDF is unclear, do not invent its original meaning. Flag it for verification.
+- Additional educational explanations may be included, but distinguish them from the original blueprint content.
+
+The final application must cover the entire scope of the attached blueprint.
+
+---
+
+# 3. PRODUCT VISION
+
+Build a premium educational platform called:
+
+**PHYSICS LAB**
+
+Tagline: Explore Physics. Experiment. Understand.
+
+The platform should make learning physics feel like playing with a sophisticated virtual laboratory.
+
+A student should be able to:
+
+- Select a physics chapter.
+- Explore a concept visually.
+- Change physical parameters.
+- Start, pause, resume, and reset an experiment.
+- Observe realistic physical behavior.
+- See mathematical calculations update instantly.
+- Understand how changing one variable affects another.
+- Explore interactive graphs.
+- Compare different experimental conditions.
+- Follow step-by-step explanations.
+- Test their understanding through questions and challenges.
+
+The experience should be extremely intuitive, engaging, informative, and accessible to students who have little prior knowledge of physics.
+
+The application must support both Bengali and English terminology where appropriate.
+
+---
+
+# 4. TECHNOLOGY STACK AND ARCHITECTURE
+
+Use the following technology stack:
+
+- React
+- TypeScript
+- Vite
+- Modern CSS / CSS Modules
+- Framer Motion for UI animations where appropriate
+- Lucide React for icons
+- Recharts or another suitable charting library
+- HTML5 Canvas or SVG for physics visualizations
+- React Router with GitHub Pages-compatible routing, preferably HashRouter
+- Vitest for essential calculation and simulation tests
+
+Architecture requirements:
+
+1. Use a clean, modular, component-based architecture.
+2. Separate physics calculations from UI components.
+3. Each simulation must have its own reusable physics engine or calculation module.
+4. Avoid putting the entire application into one large component.
+5. Use TypeScript interfaces and strict typing.
+6. Maintain consistent naming conventions.
+7. Keep components reusable and maintainable.
+8. Avoid unnecessary dependencies.
+9. Do not require paid APIs, secret API keys, or external backend services.
+10. All essential learning features and simulations must work without a backend.
+
+Use localStorage for appropriate client-side preferences, such as:
+
+- Theme preference
+- Language preference
+- Completed lessons
+- Learning progress
+- Bookmarked simulations
+- Last visited chapter
+
+The application must work as a static website that can be deployed directly to GitHub Pages.
+
+---
+
+# 5. PREMIUM UI/UX DESIGN SYSTEM
+
+Design a visually impressive, professional educational application.
+
+The design should feel like a combination of:
+
+- A premium modern mobile application
+- An interactive science laboratory
+- A sophisticated educational dashboard
+
+Avoid generic template designs.
+
+## Visual Direction
+
+Use a clean, modern, elegant interface.
+
+Suggested design direction:
+
+- Deep navy / charcoal backgrounds where appropriate.
+- Soft neutral surfaces.
+- Carefully selected accent colors.
+- Subtle gradients.
+- Beautifully designed cards.
+- Smooth rounded corners.
+- Elegant typography.
+- Consistent spacing.
+- Professional icons.
+- Subtle shadows and borders.
+- Beautiful charts and visual indicators.
+
+The visual design must remain clean and readable.
+
+Avoid:
+
+- Excessive gradients.
+- Excessive glassmorphism.
+- Too many colorful elements.
+- Unnecessary decorative animations.
+- Cluttered layouts.
+- Tiny text.
+- Generic AI-generated dashboard aesthetics.
+
+Use a consistent design system throughout the application.
+
+## Dark Mode and Light Mode
+
+Implement fully functional:
+
+- Dark Mode
+- Light Mode
+
+Users must be able to switch between them.
+
+Remember their selected theme.
+
+Every screen, chart, simulation, modal, and component must adapt correctly to the selected theme.
+
+---
+
+# 6. EXTREMELY IMPORTANT: MOBILE-FIRST NATIVE APP EXPERIENCE
+
+This is one of the highest priorities.
+
+The website must be FULLY RESPONSIVE across:
+
+- Small Android phones
+- Large Android phones
+- iPhones
+- Tablets
+- Laptops
+- Desktop monitors
+
+However, mobile responsiveness alone is not enough.
+
+**On mobile devices, the application should feel like a real native Android/iOS educational app rather than a traditional website squeezed into a small screen.**
+
+## Mobile UX Requirements
+
+1. Implement a mobile-first layout.
+2. Use a beautiful mobile navigation system.
+3. Use a fixed bottom navigation bar where appropriate.
+4. Use comfortable touch targets.
+5. Use smooth page transitions.
+6. Use mobile-friendly sliders and controls.
+7. Avoid horizontal scrolling.
+8. Avoid unnecessarily small buttons.
+9. Use appropriate spacing for thumb interaction.
+10. Make charts readable on narrow screens.
+11. Use responsive simulation canvases.
+12. Adapt simulation controls to mobile screen sizes.
+13. Use bottom sheets or mobile-friendly drawers where appropriate.
+14. Respect device safe areas.
+15. Avoid layouts that break when the mobile keyboard opens.
+16. Ensure no buttons or controls overlap.
+
+The simulation visualization must remain the primary focus on mobile.
+
+For example, a projectile motion simulation should display:
+
+- The animated projectile scene.
+- A clear control panel.
+- Important live values.
+- Graphs.
+
+These elements should be arranged intelligently for a mobile screen, not simply compressed.
+
+Use collapsible sections, tabs, bottom sheets, or expandable panels to maintain usability.
+
+## PWA Support
+
+Where feasible, implement Progressive Web App functionality:
+
+- Web app manifest
+- Installable application support
+- Appropriate application icons
+- Standalone display mode
+- Basic offline support for cached application assets
+
+Do not make offline simulation functionality dependent on external APIs.
+
+---
+
+# 7. APPLICATION STRUCTURE
+
+Create the following main application sections.
+
+## A. Home Dashboard
+
+Create a beautiful educational dashboard.
+
+Include:
+
+- Welcome section
+- Overall learning progress
+- Total available simulations
+- Recently explored simulations
+- Continue Learning section
+- Recommended experiments
+- Chapter exploration
+- Popular simulations
+- Quick access to the Physics Lab
+
+The dashboard should immediately help a student decide what to learn next.
+
+Do not make the dashboard unnecessarily complicated.
+
+## B. Chapters Explorer
+
+Create a dedicated chapter exploration page.
+
+Organize the entire Physics 1st Paper syllabus based on the attached PDF.
+
+Each chapter card should include:
+
+- Chapter name
+- Short description
+- Relevant physics concepts
+- Number of simulations
+- Learning status
+- Explore button
+
+Add useful search and filtering functionality.
+
+## C. Physics Simulation Laboratory
+
+This is the CORE feature of the entire application.
+
+Create a dedicated environment where students can explore all available simulations.
+
+Each simulation should have:
+
+- Simulation title
+- Short introduction
+- Learning objectives
+- Interactive experiment area
+- Parameter controls
+- Real-time numerical results
+- Formula panel
+- Step-by-step explanation
+- Interactive graphs
+- Experiment instructions
+- Reset functionality
+- Related concepts
+
+The laboratory must be visually impressive and easy to understand.
+
+## D. Formula Explorer
+
+Create a searchable formula library.
+
+For each formula, display:
+
+- Formula name
+- Mathematical expression
+- Explanation of every symbol
+- SI units
+- Meaning of the formula
+- Conditions under which it applies
+- Related physics concepts
+- Related simulations
+
+Allow students to navigate from a formula directly to its relevant simulation.
+
+## E. Learning Center
+
+Create an educational explanation system.
+
+For each physics concept:
+
+1. Explain the concept in simple language.
+2. Give an intuitive real-world example.
+3. Explain the relevant formula.
+4. Explain each variable.
+5. Demonstrate how the formula works.
+6. Show a numerical example.
+7. Provide a related interactive experiment.
+8. Include a short knowledge-check question.
+
+Make explanations understandable for beginners.
+
+## F. Progress and Bookmarks
+
+Implement functional learning progress tracking.
+
+Allow students to:
+
+- Bookmark simulations.
+- Mark concepts as completed.
+- Continue previously explored lessons.
+- View their learning activity.
+- Track chapter completion.
+
+Persist these preferences locally.
+
+## G. Settings
+
+Include:
+
+- Theme selection
+- Language selection
+- Sound preference, if sound is implemented
+- Learning preferences
+- Reset learning progress option
+
+---
+
+# 8. COMPLETE SIMULATION MODULES
+
+You must implement all 12 major simulation modules from the attached PDF.
+
+Do not treat these as simple decorative animations.
+
+Every module must have real physics calculations, working controls, and meaningful visual feedback.
+
+## MODULE 01: Measurement & Uncertainty Lab
+
+Implement:
+
+- Measurement experiments
+- Repeated measurements
+- Absolute error
+- Relative error
+- Percentage error
+- Mean value
+- Mean deviation
+- Standard deviation
+
+Interactive features:
+
+- Adjustable true value
+- Measurement precision
+- Number of measurements
+- Random measurement variations
+- Systematic measurement offset
+
+Visualizations:
+
+- Measurement scale
+- Measurement indicators
+- Data distribution
+- Deviation visualization
+
+Display calculated values in real time.
+
+Explain the difference between accuracy and precision.
+
+## MODULE 02: Vector Operations Studio
+
+Implement:
+
+- Vector addition
+- Vector subtraction
+- Vector components
+- Resultant vector
+- Dot product
+- Cross product
+- Unit vectors
+- Direction cosines
+- Relative velocity
+- 2D and 3D vector visualization
+
+Interactive features:
+
+- Adjustable vector magnitude
+- Adjustable angle
+- Multiple vectors
+- Coordinate system
+- Vector projection
+
+Visualizations:
+
+- Vector arrows
+- Parallelogram rule
+- Head-to-tail addition
+- Component decomposition
+- Cross-product direction
+- Dot-product projection
+
+Advanced visualization:
+
+- Gradient
+- Divergence
+- Curl
+
+Make vector operations visually intuitive.
+
+## MODULE 03: Motion & Kinematics Lab
+
+Implement:
+
+- Uniform motion
+- Uniform acceleration
+- Deceleration
+- Displacement
+- Velocity
+- Acceleration
+- Free fall
+- Vertical motion
+
+Interactive parameters:
+
+- Initial velocity
+- Acceleration
+- Time
+- Direction
+- Gravitational acceleration
+
+Visualizations:
+
+- Moving vehicle or object
+- Position indicators
+- Velocity arrows
+- Acceleration arrows
+
+Interactive graphs:
+
+- Position vs Time
+- Velocity vs Time
+- Acceleration vs Time
+
+Explain graph slopes and areas.
+
+## MODULE 04: Projectile Motion Explorer
+
+Implement a realistic 2D projectile motion simulation.
+
+Parameters:
+
+- Initial velocity
+- Launch angle
+- Initial height
+- Gravitational acceleration
+- Air resistance toggle, if implemented
+
+Visualizations:
+
+- Projectile trajectory
+- Horizontal velocity component
+- Vertical velocity component
+- Maximum height
+- Landing position
+- Range
+
+Live values:
+
+- Horizontal displacement
+- Vertical displacement
+- Current velocity
+- Current acceleration
+- Time of flight
+- Maximum height
+- Horizontal range
+
+Graphs:
+
+- Trajectory
+- X vs Time
+- Y vs Time
+- Horizontal Velocity vs Time
+- Vertical Velocity vs Time
+
+Allow students to compare different launch angles and velocities.
+
+Clearly explain when the standard range and time-of-flight formulas apply.
+
+## MODULE 05: Circular & Rotational Motion Lab
+
+Implement:
+
+- Angular displacement
+- Angular velocity
+- Angular acceleration
+- Linear velocity
+- Centripetal acceleration
+- Centripetal force
+- Torque
+- Moment of inertia
+- Rotational kinetic energy
+
+Interactive parameters:
+
+- Mass
+- Radius
+- Angular velocity
+- Angular acceleration
+- Applied force
+- Lever arm
+
+Visualizations:
+
+- Rotating wheel
+- Rotating disc
+- Tangential velocity
+- Centripetal acceleration
+- Torque direction
+
+Graphs:
+
+- Angular displacement vs Time
+- Angular velocity vs Time
+- Angular acceleration vs Time
+
+## MODULE 06: Forces, Friction & Collisions Lab
+
+Implement:
+
+- Newton's laws of motion
+- Force and acceleration
+- Momentum
+- Impulse
+- Conservation of momentum
+- Static friction
+- Kinetic friction
+- Inclined plane
+- Elastic collision
+- Inelastic collision
+- Center of mass
+
+Interactive parameters:
+
+- Mass
+- Applied force
+- Friction coefficient
+- Surface type
+- Inclination angle
+- Initial velocities
+- Collision type
+
+Visualizations:
+
+- Moving blocks
+- Free-body diagrams
+- Force vectors
+- Friction direction
+- Collision animation
+
+Graphs:
+
+- Force vs Time
+- Momentum vs Time
+- Velocity vs Time
+
+Compare momentum and kinetic energy before and after collisions.
+
+## MODULE 07: Work, Energy & Power Laboratory
+
+Implement:
+
+- Work
+- Variable force
+- Kinetic energy
+- Potential energy
+- Elastic potential energy
+- Work-energy theorem
+- Power
+- Efficiency
+- Energy conservation
+
+Interactive parameters:
+
+- Mass
+- Applied force
+- Displacement
+- Angle
+- Height
+- Spring constant
+- Friction
+
+Visualizations:
+
+- Moving objects
+- Lifting objects
+- Spring compression
+- Energy transformation
+
+Display live energy indicators.
+
+Graphs:
+
+- Force vs Displacement
+- Energy vs Time
+- Energy distribution
+
+Explain energy conservation and energy loss due to friction.
+
+## MODULE 08: Gravity, Orbits & Escape Velocity
+
+Implement:
+
+- Newton's universal gravitation
+- Gravitational field
+- Gravitational potential
+- Variation of gravitational acceleration
+- Orbital velocity
+- Orbital period
+- Escape velocity
+
+Interactive parameters:
+
+- Central mass
+- Planet radius
+- Satellite altitude
+- Satellite mass
+- Initial orbital velocity
+
+Visualizations:
+
+- Planet
+- Satellite
+- Orbital trajectory
+- Gravitational field indicators
+- Escape trajectory
+
+Graphs:
+
+- Gravitational acceleration vs Height
+- Gravitational Force vs Distance
+- Orbital Period vs Radius
+
+## MODULE 09: Elasticity & Fluid Properties Lab
+
+Implement:
+
+- Stress
+- Strain
+- Young's modulus
+- Bulk modulus
+- Shear modulus
+- Elastic deformation
+- Elastic potential energy
+- Fluid pressure
+- Buoyant force
+
+Interactive parameters:
+
+- Material
+- Length
+- Cross-sectional area
+- Applied force
+- Fluid density
+- Depth
+- Displaced volume
+
+Visualizations:
+
+- Stretching wire
+- Material deformation
+- Force-extension graph
+- Pressure at different depths
+- Floating and submerged objects
+
+Graphs:
+
+- Stress vs Strain
+- Force vs Extension
+- Pressure vs Depth
+
+## MODULE 10: Simple Harmonic Motion Studio
+
+Implement:
+
+- SHM
+- Spring-mass system
+- Simple pendulum
+- Displacement
+- Velocity
+- Acceleration
+- Period
+- Frequency
+- Angular frequency
+- Kinetic energy
+- Potential energy
+- Total mechanical energy
+
+Interactive parameters:
+
+- Mass
+- Spring constant
+- Amplitude
+- Pendulum length
+- Gravitational acceleration
+- Phase
+
+Visualizations:
+
+- Oscillating spring
+- Pendulum motion
+- Equilibrium position
+- Extreme positions
+- Velocity and acceleration indicators
+
+Graphs:
+
+- Displacement vs Time
+- Velocity vs Time
+- Acceleration vs Time
+- Energy vs Time
+
+Include damping as an optional advanced experiment.
+
+## MODULE 11: Wave & Sound Laboratory
+
+Implement:
+
+- Wave propagation
+- Wave amplitude
+- Wavelength
+- Frequency
+- Period
+- Wave velocity
+- Phase difference
+- Wave superposition
+- Standing waves
+- Sound intensity
+- Decibel level
+
+Interactive parameters:
+
+- Amplitude
+- Frequency
+- Wavelength
+- Medium wave speed
+- Source power
+- Distance
+
+Visualizations:
+
+- Transverse wave
+- Longitudinal wave
+- Compression and rarefaction
+- Interference
+- Nodes and antinodes
+
+Graphs:
+
+- Displacement vs Position
+- Displacement vs Time
+- Intensity vs Distance
+- Decibel vs Distance
+
+## MODULE 12: Gas Laws & Molecular Kinetic Theory
+
+Implement:
+
+- Boyle's law
+- Charles's law
+- Pressure-temperature relationship
+- Combined gas law
+- Ideal gas equation
+- Real gas equation
+- RMS molecular velocity
+- Average kinetic energy
+- Kinetic theory of gases
+
+Interactive parameters:
+
+- Temperature
+- Pressure
+- Volume
+- Number of particles
+- Gas quantity
+- Van der Waals parameters
+
+Visualizations:
+
+- Molecular motion
+- Random particle collisions
+- Container
+- Moving piston
+- Temperature-dependent particle velocity
+
+Graphs:
+
+- Pressure vs Volume
+- Volume vs Temperature
+- Pressure vs Temperature
+- Molecular speed distribution
+
+IMPORTANT: Use Kelvin for gas-law calculations.
+
+Clearly distinguish ideal gas assumptions from real gas behavior.
+
+---
+
+# 9. PHYSICS ENGINE: ACCURACY IS NON-NEGOTIABLE
+
+This is an educational physics application.
+
+Incorrect calculations are unacceptable.
+
+For every simulation:
+
+1. Implement actual mathematical equations.
+2. Separate physics calculations from rendering.
+3. Use consistent SI units.
+4. Validate input ranges.
+5. Avoid division by zero.
+6. Handle invalid mathematical operations.
+7. Handle edge cases.
+8. Ensure graphs use actual simulation data.
+9. Ensure numerical values match the displayed animation.
+10. Ensure all dependent values update when a parameter changes.
+
+Use analytical solutions where appropriate.
+
+Use numerical integration when the physics model requires it.
+
+For numerical simulations:
+
+- Use an appropriate integration method.
+- Keep physics time independent of rendering frame rate.
+- Avoid unstable large time steps.
+- Consider using fixed-step integration.
+- Validate results against known analytical cases.
+
+For every simulation, clearly communicate the physical assumptions.
+
+Examples:
+
+- Constant acceleration equations require constant acceleration.
+- Standard projectile range equations require their stated launch and landing height conditions.
+- Ideal circular orbit formulas require circular orbital assumptions.
+- Simple pendulum period equations assume small oscillations.
+- Ideal gas equations assume the ideal gas model.
+
+Do not visually imply that an approximation is an exact physical law.
+
+---
+
+# 10. INTERACTIVE SIMULATION EXPERIENCE
+
+All simulations must share a consistent control system.
+
+Implement:
+
+- Play
+- Pause
+- Resume
+- Reset
+- Speed control
+- Step forward, where appropriate
+- Timeline control, where appropriate
+- Parameter sliders
+- Numeric input fields
+- Live calculation panels
+- Formula explanations
+- Graph selection
+- Fullscreen experiment mode
+
+When a user changes a parameter:
+
+- Update the physics calculations.
+- Update the animation.
+- Update the numerical values.
+- Update the graph.
+- Update the formula substitution.
+
+Everything must remain synchronized.
+
+Avoid fake interactions.
+
+A button must perform its advertised action.
+
+A slider must actually affect the corresponding physics variable.
+
+A graph must represent real calculated values.
+
+A reset button must restore the correct initial state.
+
+---
+
+# 11. MAKE LEARNING EXTREMELY EASY
+
+Do not assume that every student already understands physics.
+
+Every simulation should include a beginner-friendly learning experience.
+
+Use the following structure:
+
+### Step 1: Understand the Concept
+
+Explain the physics concept in simple, conversational language.
+
+### Step 2: Observe
+
+Show a visual demonstration before requiring the student to understand the mathematics.
+
+### Step 3: Experiment
+
+Invite the student to change parameters and observe what happens.
+
+### Step 4: Understand the Formula
+
+Show the relevant equation and explain every variable.
+
+### Step 5: Live Calculation
+
+Show how the current experimental values are substituted into the equation.
+
+### Step 6: Interpret the Result
+
+Explain WHY the result changed.
+
+### Step 7: Test Yourself
+
+Provide a small interactive question or prediction challenge.
+
+### Step 8: Explore Further
+
+Suggest related formulas, concepts, and experiments.
+
+Use progressive disclosure.
+
+Do not overwhelm beginners with every formula and technical detail at once.
+
+Advanced explanations should be available when students want them.
+
+---
+
+# 12. INTERACTIVE GRAPHS AND DATA VISUALIZATION
+
+Graphs are a major part of this platform.
+
+Implement beautiful, interactive, responsive graphs.
+
+Requirements:
+
+- Accurate axes
+- Correct units
+- Dynamic data
+- Useful legends
+- Hover tooltips
+- Responsive scaling
+- Smooth updates
+- Clear labels
+- Grid lines
+- Zoom or selection where appropriate
+
+Whenever mathematically meaningful, explain:
+
+- What the slope represents.
+- What the area under the curve represents.
+- What the shape of the graph indicates.
+
+Allow students to compare graphs generated by different parameter settings.
+
+Graphs must never be static illustrations pretending to represent experimental results.
+
+---
+
+# 13. EDUCATIONAL TOOLS
+
+Implement these additional learning tools where appropriate:
+
+## Experiment Comparison
+
+Allow students to compare two different experiments.
+
+Example:
+
+- Two projectile launch angles.
+- Two different masses.
+- Two friction coefficients.
+- Two spring constants.
+
+## Prediction Challenges
+
+Before running an experiment, ask students to predict what will happen.
+
+After running it, compare their prediction with the actual result.
+
+## Formula Substitution
+
+Display the actual formula and show numerical substitution step by step.
+
+## Experiment Presets
+
+Provide useful predefined experiments:
+
+- Beginner
+- Standard
+- Advanced
+- Real-world example
+
+## Knowledge Checks
+
+Include short questions after relevant experiments.
+
+Provide explanations for both correct and incorrect answers.
+
+---
+
+# 14. PERFORMANCE AND ACCESSIBILITY
+
+The application must be optimized.
+
+Requirements:
+
+- Smooth animations.
+- Responsive rendering.
+- Efficient state updates.
+- Avoid unnecessary component re-renders.
+- Clean event listener management.
+- Proper cleanup of animation loops.
+- No memory leaks.
+- Lazy-load nonessential modules.
+- Optimize graph updates.
+- Respect reduced-motion preferences.
+- Keyboard accessibility.
+- Accessible labels for controls.
+- Good color contrast.
+- Clear focus indicators.
+
+The application must remain usable on average Android phones, not just powerful desktop computers.
+
+Avoid excessive particle counts and expensive visual effects on mobile.
+
+---
+
+# 15. GITHUB PAGES DEPLOYMENT: CRITICAL REQUIREMENT
+
+I will push the completed project from Google AI Studio directly to GitHub.
+
+After that, I want to deploy it using:
+
+GitHub Repository → Settings → Pages → Build and deployment → Source → GitHub Actions.
+
+I expect the project to build and deploy automatically.
+
+Therefore, YOU MUST PREPARE THE PROJECT SPECIFICALLY FOR GITHUB PAGES.
+
+## Required Deployment Configuration
+
+Use Vite with a GitHub Pages-compatible configuration.
+
+Create a working GitHub Actions workflow:
+
+`.github/workflows/build.yml`
+
+The workflow must:
+
+1. Trigger on pushes to the main branch.
+2. Support manual workflow dispatch.
+3. Install dependencies.
+4. Build the production application.
+5. Upload the correct Vite build output directory.
+6. Deploy using the official GitHub Pages deployment actions.
+7. Use the required permissions.
+8. Configure concurrency appropriately.
+
+Use the official GitHub Pages Actions workflow pattern with:
+
+- actions/checkout
+- actions/setup-node
+- npm ci
+- npm run build
+- actions/configure-pages
+- actions/upload-pages-artifact
+- actions/deploy-pages
+
+Use compatible stable action versions.
+
+## Vite Configuration
+
+Configure the Vite base path correctly.
+
+The application must support both:
+
+- A GitHub project repository URL.
+- A GitHub root/custom-domain deployment.
+
+Do not hardcode an incorrect repository path.
+
+Use an appropriate environment-based or relative base configuration.
+
+Ensure that:
+
+- CSS loads correctly.
+- JavaScript loads correctly.
+- Images load correctly.
+- Fonts load correctly.
+- Icons load correctly.
+- Routes work correctly.
+- Static assets work after deployment.
+
+Use HashRouter or another GitHub Pages-compatible routing strategy to avoid 404 errors when refreshing nested pages.
+
+## Build Reliability
+
+The repository must include:
+
+- package.json
+- package-lock.json
+- index.html
+- vite.config.ts
+- tsconfig.json
+- src/
+- public/
+- .github/workflows/build.yml
+
+Include all required configuration files.
+
+Do not leave deployment configuration incomplete.
+
+Do not depend on a development server.
+
+Do not require Firebase or another backend just to make the core application work.
+
+IMPORTANT:
+
+The application must be buildable using:
+
+`npm ci`
+
+`npm run build`
+
+The generated production build must be deployable to GitHub Pages.
+
+---
+
+# 16. CODE QUALITY AND TESTING
+
+Before considering the project complete:
+
+Perform a systematic quality check.
+
+### Functional Testing
+
+Check:
+
+- Navigation
+- Chapter selection
+- Simulation selection
+- Parameter controls
+- Play/Pause/Reset
+- Real-time calculations
+- Graph updates
+- Formula panels
+- Theme switching
+- Language switching
+- Bookmarks
+- Progress tracking
+- Local storage
+- Mobile navigation
+- Responsive layouts
+
+### Physics Testing
+
+For each physics module:
+
+- Test default values.
+- Test minimum values.
+- Test maximum values.
+- Test boundary conditions.
+- Test special cases.
+- Verify formulas.
+- Verify units.
+- Compare against known theoretical results.
+
+### Technical Testing
+
+Run:
+
+- TypeScript checks
+- Production build
+- Available automated tests
+
+Fix all errors that prevent a successful build.
+
+Do not claim that something has been tested unless you actually performed the test.
+
+Do not leave console errors or broken interactions.
+
+---
+
+# 17. DEVELOPMENT EXECUTION STRATEGY
+
+Build the actual application in a structured order.
+
+### Phase 1: Foundation
+
+- Set up project architecture.
+- Install dependencies.
+- Configure Vite.
+- Configure routing.
+- Create design system.
+- Implement responsive navigation.
+- Implement theme system.
+
+### Phase 2: Main Application
+
+- Dashboard.
+- Chapter explorer.
+- Formula explorer.
+- Learning center.
+- Progress tracking.
+- Settings.
+
+### Phase 3: Simulation Engine
+
+Implement the physics calculation layer and common simulation controls.
+
+### Phase 4: All 12 Simulations
+
+Develop every simulation module with:
+
+- Working physics
+- Interactive animation
+- Parameter controls
+- Live data
+- Graphs
+- Formula explanation
+- Learning instructions
+
+### Phase 5: Polish
+
+- Mobile optimization.
+- UI refinement.
+- Animations.
+- Accessibility.
+- Performance optimization.
+
+### Phase 6: Validation and Deployment
+
+- Run tests.
+- Fix bugs.
+- Run production build.
+- Verify GitHub Pages configuration.
+- Create the final build.yml workflow.
+
+Do not stop after building the dashboard or a few sample simulations.
+
+The entire platform must be implemented.
+
+If the environment has output or context limitations, prioritize completing the architecture and working core features, then continue implementing the remaining modules systematically. Never silently replace unfinished modules with placeholders.
+
+---
+
+# 18. FINAL ACCEPTANCE CRITERIA
+
+The project is considered complete only when all of the following are satisfied:
+
+- The application runs successfully.
+- The design is premium and consistent.
+- The entire application is mobile responsive.
+- Mobile navigation feels native-app-like.
+- All 12 simulation modules are implemented.
+- Physics calculations are accurate within their stated models.
+- Animations respond to actual physics calculations.
+- All interactive controls work.
+- Graphs display actual data.
+- Formulas and explanations are informative.
+- Beginner-friendly learning instructions are available.
+- Dark and light themes work.
+- User preferences persist locally.
+- No essential feature requires a paid API.
+- Production build succeeds.
+- GitHub Actions build.yml exists and is correctly configured.
+- GitHub Pages deployment is supported.
+
+---
+
+# 19. FINAL INSTRUCTIONS
+
+Now carefully inspect the attached PDF and begin developing the complete application.
+
+Make professional design decisions independently.
+
+Do not ask me to approve every small design decision.
+
+Prioritize usability, educational value, scientific accuracy, visual quality, and functional completeness.
+
+Do not just tell me how to build this application.
+
+**BUILD THE ACTUAL APPLICATION.**
+
+Do not deliver a static prototype.
+
+Do not deliver a landing page pretending to be a complete application.
+
+Do not use fake simulation data.
+
+Do not leave important buttons non-functional.
+
+Do not omit simulation modules.
+
+If something is incomplete, continue working on it instead of declaring the project finished.
+
+When development is complete, provide a concise summary of:
+
+1. Implemented application features.
+2. Completed simulation modules.
+3. Important project files.
+4. Physics validation and build-test results.
+5. GitHub Pages deployment instructions.
+
+**FINAL GOAL: Deliver a beautiful, scientifically accurate, fully interactive, beginner-friendly, mobile-first Physics Learning Application that is ready to push to GitHub and deploy through GitHub Actions.**
